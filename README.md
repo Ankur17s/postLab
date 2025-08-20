@@ -43,10 +43,10 @@ Clone the repository and install dependencies:
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/your-repo-name.git
+git clone https://github.com/Ankur17s/postLab.git
 
 # Navigate into the project
-cd your-repo-name
+cd postLab
 
 # Install dependencies
 npm install
